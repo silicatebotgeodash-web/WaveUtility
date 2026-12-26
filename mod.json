@@ -1,0 +1,9 @@
+{
+    "geode": "6.1.0",
+    "gd": { "android": "2.2091", "win": "2.2091" },
+    "version": "v0.1.0",
+    "id": "waveuser.wave-utility",
+    "name": "Wave Utility",
+    "developer": "waveuser",
+    "description": "Editor wave path and auto wave for testing your own levels."
+}
